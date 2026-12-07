@@ -7,8 +7,8 @@ site:
   options:
     logo_text: test
     logo_url: https://kmc0707.github.io/Journal-test/
-    # logo: brand/logo.svg
-    # favicon: brand/logo.svg
+    logo: brand/logo.svg
+    favicon: brand/logo.svg
     # Where the logo links; a full https URL (a relative one resolves against the domain root).
     # logo_url: https://example.org
 project:
